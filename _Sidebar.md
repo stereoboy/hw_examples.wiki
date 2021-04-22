@@ -1,3 +1,2 @@
-#### [UART](UART) ####
-
-#### [USB](USB) ####
+* [UART](UART)
+* [USB](USB)
